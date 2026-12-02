@@ -13,7 +13,6 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 public class Implicit_Wait {
 
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
 		
 		WebDriver d = new ChromeDriver();
 		d.manage().window().maximize();
